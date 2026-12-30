@@ -1,6 +1,6 @@
 # Majorana Nanowires: The Hunt for Topological Qubits
 
-Numerical calculations for the report *Majorana Nanowires: The Hunt for Topological Qubits*, written for the course LMAPR2015 Physics of Nanostructures (UCLouvain, December 2026).
+Numerical calculations for the report *Majorana Nanowires: The Hunt for Topological Qubits*, written for the course LMAPR2015 Physics of Nanostructures (December 2026).
 
 The notebook [`Appendix_Majorana_Nanowires.ipynb`](Appendix_Majorana_Nanowires.ipynb) contains the code of all the computed figures of the report. It solves two models:
 
@@ -21,16 +21,7 @@ The figures are in the folder [`pics`](pics), in PDF and PNG. The numbers are th
 | 7 | [`fig7_bdg_spectrum`](pics/fig7_bdg_spectrum.png) | Bogoliubov–de Gennes spectrum below, at and above the transition |
 | 8 | [`fig8_finite_wire`](pics/fig8_finite_wire.png) | Lowest levels of wires of 0.6 µm and 3 µm as a function of the field |
 
-## Running the notebook
-
-With Python 3:
-
-```
-pip install -r requirements.txt
-jupyter notebook Appendix_Majorana_Nanowires.ipynb
-```
-
-Then run all the cells. It takes about one minute, and the figures are saved in `pics`.
+It takes about one minute to run all the cells, and the figures are saved in `pics`.
 
 ## References
 
